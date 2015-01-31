@@ -5,3 +5,4 @@ In order to use the platform you must create a room and then send or share the u
 
 Nobody has to register or install nothing in your computer, just access to the URL with the browser.
 
+![](https://github.com/loowid/loowid-doc/blob/master/images/platform.png)
