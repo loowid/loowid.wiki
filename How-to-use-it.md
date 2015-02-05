@@ -26,6 +26,9 @@ Both panels, connections and chat, can be collapsed to get a bigger video area, 
 
 ![LooWID components](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/3-app-components.png)
 
+
+
+
 ## Start your meeting
 
 ### Share the URL
@@ -57,6 +60,9 @@ If participant accepts those files you’ll start sending them directly from bro
 ![Share file controls](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/7-file-status.png)
 
 Now that you know the main elements, let’s talk of some options you can configure of your room. 
+
+
+
 
 ## Room configuration
 
@@ -99,6 +105,8 @@ By default someone with the link of the room would be able to access it when own
 
 ![Password request](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/12-pasword.png)
 
+
+
 ## Sharing your desktop
 
 Share desktop, just now, is a feature that **is only available if you are using Chrome** on a Mac, Windows or Linux. In order to do that you will also need to install a Chrome extension. The easiest way to do that is:
@@ -118,6 +126,8 @@ Share desktop, just now, is a feature that **is only available if you are using 
 ![Select the window to share](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/15-select-window.png)
 
 Selecting the window of your slides would be a valid option to do an online presentation. 
+
+
 
 ## Using the chat
 
