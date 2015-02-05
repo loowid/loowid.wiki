@@ -4,128 +4,127 @@ Once you acceded to www.loowid.com or your own LooWID instance, you'll find the 
 
 ![landing page access](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/1-landing.png)
 
-After some seconds your LooWID room will be available. Congratulations you are a new room owner. If it’s the first time you enter to the room you will be asked to grant Notification permission. It’s recommendable you accept it, but we’ll talk about them later. 
+After some seconds your LooWID room will be available. Congratulations you are a new **room owner**. If it’s the first time you enter to the room, you will be asked to grant **Notification permission**. It’s recommendable you accept it, but we’ll talk about them later. 
 
-IMG permission
+![Notification permission](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/2-noti-permis.png)
 
 In the room you'll see the following elements:
 
-1.- Main Media Area: Here you’ll have all participant’s video window. You’ll be able to move and resize each window for all this area.
+1- **Main Media Area**: Here you’ll have all participant’s **media windows**. You’ll be able to **move** and **resize** each window for all this area.
 
-2.- Control Bar: In this bar you’ll find the buttons to activate desktop, video, and audio capture. There are also buttons to access to the room configuration (as room owner) and the audio alerts activation (just in case you blocked Notifications on desktop). At the right of this bar you’ll see the button to leave the room.
+2- **Control Bar**: In this bar you’ll find the buttons to **activate desktop, video, and audio capture**. There are also buttons to access to the **room configuration** (as room owner) and the audio alerts activation (just in case you blocked Notifications on desktop). At the right of this bar you’ll see the button to **leave the room**.
 
-3.- Connections status pannel: At the left of the room, you’ll have the list of participants in the conversation. This list will be useful to perform actions with users like sharing files, change profile information, ask for sharing a participant device, and eject whoever you want.
+3- **Connections status panel**: At the left of the room, you’ll have the **list of participants** in the conversation. This list will be useful to perform actions with users like sharing files, change profile information, ask for sharing a participant device, and eject whoever you want.
 
 4.- Chat panel: There is a chat to write messages to the other participants. Particularly useful when owner handles the session and the others maintain their microphones off.
 
 Both panels, connections and chat, can be collapsed to get a bigger video area, pressing the arrows that are at the top of each one.
 
-The first thing you need to do is share/send the URL of your room. You’ll find at the center of the Video Area, or on the head control bar.  Click with right-button and copy the URL and spread it with your guests. 
+![LooWID components](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/3-app-components.png)
 
-As soon they connect to connect to the room they will be appearing in the Connections panel. Note that if they’ve never run LooWID they will be show with an aleatory superhero name, and default image. You and your guest can change this infromation clicking in the image, but we’ll see in detail later.
+The **first thing to do** is share/send the URL of your room. You’ll find at the center of the Main Media Area, or on the Control Bar.  Click with right-button and **copy the URL and spread it with your guests**. 
 
+As soon they connect to connect to the room they will be appearing in the Connections panel. Note that if they’ve never run LooWID they will be show with an aleatory superhero name, and default image. You and your guest can change this information clicking in the image, but we’ll see in detail later.
 
+It’s time to stream your media (webcam, audio or desktop). Click on the buttons of the head control bar to star. Note that **first time browser will ask for permission** to capture audio or video from your devices. You must accept to go on.
 
-
-It’s time to stream your media (webcam, audio or desktop). Click on the buttons of the head control bar to star. 
-IMG barra. 
-
-Note that first time browser will ask for permission to capture audio or video from your devices. You must accept to go on.
-
-IMG amb permissos
+![media permission](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/4-video-perm.png)
 
 You can use the same buttons to stop sharing or just close the window. Audio is not activated by default with the cam, so you must remember to activate it also. We will see more details about sharing desktop below.
 
-IMG Note that first time browser will ask for permission to capture audio or video from your devices. You must accept to go on.
+![stop sharing media](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/5-stop-sharing.png)
 
-IMG amb stops senyalats.
+When some of your guest shares his video, a window is opened automatically in your Media Area. You can ask them for sharing but let’s see it below when we talk about room options. As owner you’ll be able to **eject** from the room and **send files** to them. There are two buttons for each guest to do that.
 
-When some of your guest would share their video a window will be opened automatically in your window area. You can ask them for sharing but let’s see it below when we talk about room options.
+![eject and send files buttons](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/6-user-buttons.png)
 
-As owner you’ll be able to eject from the room 	and send them files. There are two buttons for each guest to do that.
+To send a file click on the **cloud icon** of participant who you want to send and select the files.
+If participant accepts those files you’ll start sending them directly from browser to browser. Once you started an upload, you can cancel it. When file transfer raises to 100% participant will be able to open or download the file to his hard-drive. 
 
-IMG amb els dos botons.
+![Share file controls](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/7-file-status.png)
 
-To send a file click on the cloud icon of participant who you want to send  and select the files.
- If participant accepts those files you’ll start sending them directly from browser to browser. Once you started a upload, you can cancel it. When file transfer raises to 100% participant will be able to open or download the file to his harddrive. 
+Now that you know the main elements, let’s talk of some options you can configure of your room. 
 
-IMG Descarrega user
+## Room configuration
 
-Now, that you know the main elements let’s talk of some options you can configure of your room. As I explained above, you’ll see the options button in the top header bar. The main options you can configure are:
+As I explained above, you’ll see the options button in the top header bar. The main options you can configure are:
 
-IMG opcions 
+![Options menu](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/8-options.png)
 
-Standing room
+### Title
+You can set a title for the room, it will be shown at control bar at the left of the room's URL.
+
+### Standing room
 
 By default when you create a room is volatile. It means that when you (owner) exits, the room is destroyed and can’t be acceded again. Maybe you need to have a room for some time. Mark this options and the room will be active for some time (15 days). That would help you to plan a meeting and share the URL with participants some time before.
 
 When you configure the room as standing room a card with an URL address will be show. This address is the one that let you come back to the room as owner. 
 
-IMG card amb la url de standing
+![Standing room card](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/9-standing-card.png)
 
 Take care about the room won’t be active unless the owner is not present. Remeber to store that URL in a safe place because if you lose it you’ll not be able to access and the room will be lost.
 
-
-Moderate room
+### Moderate room
 
 This options allow you to handle room as moderator. By default all participants of the room can share their media without permission, but there are some scenarios where you would prefer to select who and when can share their media. If you select this options users won’t have the sharing buttons in the head bar, instead they could ask for sharing pressing the icons below their user in connections stauts bar. If you accept the request they’ll share the media. At same time you can initiate and ask to specific viewe to share a media (video, audio or desktop).
 
-IMG amb dos parts amb les icones per demanar permis
+![Ask to share icons](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/10-ask-share.png)
 
-Chat disabled
+### Chat disabled
 
 If you want to be the only person who can write to the chat, mark this option. Useful if you want to write some instructions before the session starts. You can enable again in any moment of the session.
 
-IMG Chat disabled del viewer amb un missatge de la sessió
+![Chat in viewer](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/11-chat-disabled.png)
 
-Lock room
+### Lock room
 
-Maybe you are not interested in allow to access more people to your room. When this option is selected users that aren’t yet in the room won’t be able to access. 
+Maybe you are not interested in allow to access more people to your room. When this option is selected users that aren't yet in the room won’t be able to access. 
 
-Access permission.
+### Access permission.
 
 By default someone with the link of the room would be able to access it when owner is in it. If you want to add an extra security access step can protect your room with a password. Once guests access to the room URL password will be asked. Just those who know it will enter.
 
-IMG amb pantalla de sol·licitud de password.
+![Password request](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/12-pasword.png)
 
-Sharing your desktop
+## Sharing your desktop
 
-Share desktop at the moment, is a feature that is only available if you are using Chrome on a Mac, Windows or Linux. In order to do that you will also need to install a Chrome extension. The easiest way to do that is:
-1.- Click on “Share desktop” button. A message will appear at the bottom of the screen telling about installing this extension. At the end of the message you’ll see the link to the Chrome store to the loowid extension.
-IMG missatge 
-2.- Follow the link, and install the extension.
+Share desktop, just now, is a feature that is only available if you are using Chrome on a Mac, Windows or Linux. In order to do that you will also need to install a Chrome extension. The easiest way to do that is:
 
-	IMG de la extensió
-3.- Press the reload browser’s button or just press F5. 
-4.-  Press againg the share desktop button. After some seconds the extension will ask you what to share. You can choose between full desktop or a single window. 
+1- Click on “Share desktop” button. A message will appear at the bottom of the screen telling about installing this extension. At the end of the message you’ll see the link to the Chrome store to the loowid extension.
 
-IMG  Extensió en marxa
+![Alert that you don't have installed the extension](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/13-extension-alert.png)
+ 
+2- Follow the link, and install the extension.
 
-Selection the window of your slides would be a valid option to do an online presentation. 
+![Install the extension](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/14-install-extension.png)	
 
+3- Press the reload browser’s button or just press F5. 
 
-Using the chat
+4-  Press again the share desktop button. After some seconds the extension will ask you what to share. You can choose between full desktop or a single window. 
+
+![Select the window to share](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/15-select-window.png)
+
+Selecting the window of your slides would be a valid option to do an online presentation. 
+
+## Using the chat
 
 Your room’s chat can be used for many purposes. We’ve already seen how to disable the chat from options, but it will be an useful tool to let guest participate in the session, specially when you are not seeing the rooms page. 
 
 As I explained before when you access to the room browser requests you permission to access to Notification. That means that browser can show you Notifications even if you don’t have the focus on the room page.  When you accept messages in your desktop will be displayed when people enter and exits of the room or writes in the chat. 
 
-IMG de notificació
+![Notification shown while you are doing a presentation](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/16-question.png)
 
 If you don’t want that kind of notifications (maybe you want to share your full desktop and don’t want to show that notifications) you can’t either don’t accept the notification permission when browser asks for them or disabling on browser any time. 
 
-IMG de la opció de deshabilitació desde firefox i de chrome.
+![Disable notifications](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/17-block-noti.png)
 
 If you don’t allow Notifications audio notifications will be enabled.  
 
 Once you disabled Notifications chat messages are spoken when room is not focused or chat is collapsed. It’s an alternative mechanism to be alerted from your guest  (questions, suggestions, …) when you are not looking to the chat. This is a common situation if you are doing are explaining something sharing an application window. You can either disable that feature pressing the bell icon at the head controls bar. 
 
-IMG Campana
-
+![Disable audio alerts ](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/18-audio-notification.png)
 
 You can also use chat to share youtube videos and play them on the same chat. 
 
-IMG video del cGhat
+
 	
-
-
