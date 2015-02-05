@@ -143,7 +143,7 @@ Once you disabled Notifications chat messages are spoken when room is not focuse
 
 ### Play videos in the chat
 
-You can also use chat to share youtube videos and play them on the same chat. 
+You can also use chat to share YouTube videos and play them on the same chat. Just type a video's url in the chat and send it. Everybody will see the video in the chat panel.
 
-
+![YouTube Videos on chat](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/19-youtube-chat.png)
 	
