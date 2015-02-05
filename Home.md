@@ -7,10 +7,12 @@ Nobody has to register or install nothing in your computer, just access to the U
 
 ![](https://github.com/loowid/loowid-doc/blob/master/images/platform.png)
 
-To learn more about LooWID see the following sections
+## Sections
 
-[How to use it](https://github.com/loowid/loowid/wiki/How-to-use-it)
+To learn more about LooWID see the following sections:
 
-How to run your own server
-
-Setting up LTI connection
+* [How to use it](https://github.com/loowid/loowid/wiki/How-to-use-it)
+* How to run your own server
+* Setting up LTI connection
+* Roadmap
+* Transalte
