@@ -10,13 +10,17 @@ After some seconds your LooWID room will be available. Congratulations you are a
 
 In the room you'll see the following elements:
 
-1- **Main Media Area**: Here you’ll have all participant’s **media windows**. You’ll be able to **move** and **resize** each window for all this area.
+### Main Media Area 
+Here you’ll have all participant’s **media windows**. You’ll be able to **move** and **resize** each window for all this area.
 
-2- **Control Bar**: In this bar you’ll find the buttons to **activate desktop, video, and audio capture**. There are also buttons to access to the **room configuration** (as room owner) and the audio alerts activation (just in case you blocked Notifications on desktop). At the right of this bar you’ll see the button to **leave the room**.
+### Control Bar
+In this bar you’ll find the buttons to **activate desktop, video, and audio capture**. There are also buttons to access to the **room configuration** (as room owner) and the audio alerts activation (just in case you blocked Notifications on desktop). At the right of this bar you’ll see the button to **leave the room**.
 
-3- **Connections status panel**: At the left of the room, you’ll have the **list of participants** in the conversation. This list will be useful to perform actions with users like sharing files, change profile information, ask for sharing a participant device, and eject whoever you want.
+### Connections status panel
+At the left of the room, you’ll have the **list of participants** in the conversation. This list will be useful to perform actions with users like sharing files, change profile information, ask for sharing a participant device, and eject whoever you want.
 
-4.- Chat panel: There is a chat to write messages to the other participants. Particularly useful when owner handles the session and the others maintain their microphones off.
+### Chat panel
+There is a chat to write messages to the other participants. Particularly useful when owner handles the session and the others maintain their microphones off.
 
 Both panels, connections and chat, can be collapsed to get a bigger video area, pressing the arrows that are at the top of each one.
 
