@@ -63,7 +63,7 @@ Now that you know the main elements, let’s talk of some options you can config
 
 
 ### Change your information
-Every participant can change their names and pictures. To do that they have to click on their pictures and enter the name and your email. Picture is get from [Gravatar](http://www.gravatar.com) profile, be sure that you write the email address registered in your [Gravatar](http://www.gravatar.com) account. 
+Participants can change their names and pictures. To change your information click on your pictures at Connection status panel and enter your name and your email. Picture is get from [Gravatar](http://www.gravatar.com) profile, be sure that you write the email address registered in your [Gravatar](http://www.gravatar.com) account. 
 
 ![Set up your information](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/20-change-name.png) 
 
