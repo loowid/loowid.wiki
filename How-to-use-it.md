@@ -62,7 +62,10 @@ If participant accepts those files you’ll start sending them directly from bro
 Now that you know the main elements, let’s talk of some options you can configure of your room. 
 
 
+### Change your information
+Every participant can change their names and pictures. To do that they have to click on their pictures and enter the name and your email. Picture is get from [Gravatar](http://www.gravatar.com) profile, be sure that you write the email address registered in your [Gravatar](http://www.gravatar.com) account. 
 
+![Set up your information](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/20-change-name.png) 
 
 ## Room configuration
 
