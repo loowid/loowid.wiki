@@ -32,7 +32,7 @@ The first two parameters respond to the ones you configured in the previous step
 You can see more detailed information on:
 
 * [How to configure an external tool in Sakai](https://trunk-oracle.nightly.sakaiproject.org/portal/help/TOCDisplay/content.hlp?docId=howdoiconfiguretheexternaltoolltisettings)
-* [How to configure an external tool on Moodle](http://www.somerandomthoughts.com/blog/2011/11/28/moodle-2-supports-connecting-to-ims-lti-tools/)
+* [How to configure an external tool on Moodle](https://docs.moodle.org/22/en/External_tool_settings)
 * [How to configure an external tool on Canvas](http://www.edu-apps.org/tutorials.html#canvas)
 
 
