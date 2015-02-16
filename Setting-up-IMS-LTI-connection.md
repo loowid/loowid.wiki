@@ -18,7 +18,7 @@ LTI_DOMAIN=<lti-host>
 LTI_OWNER_ROLES=<lti-owner-role1>,<lti-owner-role2>,...  
 ```
 
-* **LTI_KEY**: A key for your service
+* **LTI_KEY**: A key for identify your service
 * **LTI_SECRET**: The secret to authenticate the service connection
 * **LTI_PATH** (optional): Relative endpoint path where the LTI service is listening.
 * **LTI_DOMAIN**: An alternative host name where your service is responding. Useful if your LooWID instance is running in under special proxy configuration. 
