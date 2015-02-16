@@ -130,8 +130,8 @@ if you run in linux you can set them using:
   PRIVATE_KEY=<path-to-your-privatekey.pem>
   ```
 
-  6. LTI Producer Configuration. The consumer connects with multiple loowid rooms depends on LTI context, the first user with OWNER_ROLE will be the room owner. 
-  The loowid producer entrypoint is configured with LTI_PATH (/lti). Set LTI_DOMAIN if your host is behind a proxy with other domain than req.headers.host. 
+  6. LTI Producer Configuration. The consumer connects with multiple LooWID rooms depends on LTI context, the first user with OWNER_ROLE will be the room owner. 
+  The loowid producer entrypoint is configured with LTI_PATH (/lti). Set LTI_DOMAIN if your host is behind a proxy with other domain than req.headers.host. [See more about LTI](https://github.com/loowid/loowid/wiki/Setting-up-IMS-LTI-connection)
 
   ```
   LTI_KEY=<lti-key>
