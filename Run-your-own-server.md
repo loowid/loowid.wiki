@@ -111,7 +111,7 @@ if you run in linux you can set them using:
   ```
   CEXTID=<generic-domain-plugin-id>
   ```
-  3. Xyrsys configuration, to configure access to xyrsys (https://xirsys.com/).
+  3. Enable [STUN/TURN service](https://github.com/loowid/loowid/wiki/LooWID's-communication-stack) on [XirSys](https://xirsys.com/).
   
   ```
   XIRSYS_DOMAIN=<xyrsis domain>
