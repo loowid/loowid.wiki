@@ -1,4 +1,4 @@
-LooWID stack is based in the following technologies:
+[LooWID stack](http://stackshare.io/loowid/loowid) is based in the following technologies:
 
 Development frameworks:
 * NodeJS
