@@ -1,3 +1,5 @@
+# Run on own server
+
 [LooWID stack](http://stackshare.io/loowid/loowid) is based in the following technologies:
 
 Development frameworks:

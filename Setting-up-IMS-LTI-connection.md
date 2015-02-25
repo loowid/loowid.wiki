@@ -1,3 +1,5 @@
+# Setting up IMS LTI connection
+
 Maybe you want to use your LooWID server for education and you'd like to use it with the LMS (Learning Management System) of your institution. You are lucky because LooWID has the ability to communicate with those systems like Moodle, Sakai, Canvas, Blackboard, Drupal... using the standard **IMS LTI (IMS Learning Tool Interoperability) v1.1**
 
 ## What is IMS LTI?
