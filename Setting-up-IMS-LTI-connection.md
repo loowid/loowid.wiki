@@ -24,7 +24,7 @@ LTI_OWNER_ROLES=<lti-owner-role1>,<lti-owner-role2>,...
 * **LTI_SECRET**: The secret to authenticate the service connection
 * **LTI_PATH** (optional): Relative endpoint path where the LTI service is listening.
 * **LTI_DOMAIN**: An alternative host name where your service is responding. Useful if your LooWID instance is running in under special proxy configuration. 
-* **LTI_OWNER_ROLES**: A ',' separated list with the role names of the LMS that can be as LooWID room owner.
+* **LTI_OWNER_ROLES**: A ',' separated list with the role names of the LMS that can be as LooWID room owner. From version 1.3.0 and above you are able to set this parameter also in your LTI connection as a custom parameter.
 
 ## How do I configure my LMS.
 Depending on the LMS  where you want to add LTI connection you will have follow different steps in order to fill **LTI key**, **LTI secret** and the **launch URL**.
