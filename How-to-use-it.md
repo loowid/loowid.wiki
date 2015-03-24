@@ -156,7 +156,16 @@ Once you disabled Notifications chat messages are spoken when room is not focuse
 
 ### Play videos in the chat
 
-You can also use chat to share YouTube videos and play them on a window. Just type a video's URL in the chat and send it. Everybody will see the video preview in the chat panel. When a participant click on the preview the YouTube video will be opened in a window. 
+You can also use chat to share online videos and play them on a window. Just type a video's URL in the chat and send it. Everybody will see the video preview in the chat panel. When a participant click on the preview, video will be opened in a window. 
 
 ![YouTube Videos on chat](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/19-youtube-chat.png)
+
+It can be used with following online video sources:
+* YouTube
+* Vimeo
+* DailyMotion
+
+### Share Google Presentations
+
+As described above you can also share a public **presentation** from your **Google Drive/Docs** with other participants. You just need to share the **public URL** in the chat. Then when a participant click on the GDoc icon then the presentation would be opened in a window. User could see the presentation content using the slide controls.
 	
