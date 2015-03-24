@@ -171,7 +171,7 @@ As described above you can also share a public **presentation** from your **Goog
 
 ![How to Get GDoc URL](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/21-gdoc-url.png)
 
-### Show Pretty forms from Typeform
+### Show pretty forms from Typeform
 
 [Typeform](http://www.typeform.com/) is an awesome service to create **pretty and animated forms**. If you need to get information form your room participants, you can create a form using that service and **share the public URL in the chat**. 
 
