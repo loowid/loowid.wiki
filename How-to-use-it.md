@@ -168,4 +168,26 @@ It can be used with following online video sources:
 ### Share Google Presentations
 
 As described above you can also share a public **presentation** from your **Google Drive/Docs** with other participants. You just need to share the **public URL** in the chat. Then when a participant click on the GDoc icon then the presentation would be opened in a window. User could see the presentation content using the slide controls.
-	
+
+![How to Get GDoc URL](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/21-gdoc-url.png)
+
+### Show Pretty forms from Typeform
+
+[Typeform](http://www.typeform.com/) is an awesome service to create **pretty and animated forms**. If you need to get information form your room participants, you can create a form using that service and **share the public URL in the chat**. 
+
+![Share the TypeForm URL](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/22-distribute-type.png)
+
+Once you shared the URL, users can click on **Typeform icon** and fill the form (test, quiz, user information details...) in the same room.
+
+![TypeForm opened in a room window](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/23-typeform-opened.png)
+
+## Usage reports
+Since 1.3 version there are two administation reports. First one is a historic **usage report**. That show to admin the number of rooms created per day, members per day, messages by room as well as the different room options usage. To access to it, administrator should go to `https://<hostname>/#!/stats`
+
+![Room usage report](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/24-room-statistics.png)
+
+The other report shows to the administrator the current status of **WebRTC connections** of an specific room. The report divides connection from source (screen, video and audio) and administrator can see the status of the WebRTC connection in a **graph**, where the **nodes are the members** and the **edges represent the connection status**. To access it has to go to the URL`https://<hostname/#!/r/<roomid>/webrtcstatus`
+
+![WebRTC stats report](https://raw.githubusercontent.com/loowid/loowid-doc/master/images/howtouse/25-room-webrtcstaus.png)
+
+ 
