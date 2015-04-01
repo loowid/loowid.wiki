@@ -7,9 +7,11 @@ Nobody has to register or install nothing in your computer, just access to the U
 
 ![](https://github.com/loowid/loowid-doc/blob/master/images/platform.png)
 
-You can watch the review made by Jay Weldy to see what LooWID looks like. (Thanks Jay)
+You can watch the review made by **Jay Weldy** to see what LooWID looks like. __Thanks Jay__
 
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/7mWX_KLo7iA/0.jpg)](http://www.youtube.com/watch?v=7mWX_KLo7iA)
+(Click image to play)
+
 ## Sections
 
 To learn more about LooWID see the following sections:
