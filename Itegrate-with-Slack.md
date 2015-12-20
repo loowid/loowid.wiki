@@ -1,0 +1,1 @@
+LooWID can be integradet in your slack team. 
